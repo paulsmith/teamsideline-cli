@@ -1,0 +1,6 @@
+.env
+.cookies.json
+node_modules/
+out/
+scratch/
+*.log
